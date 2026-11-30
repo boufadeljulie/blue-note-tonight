@@ -1,0 +1,27 @@
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #F2DC97, #C9A13B, #8E6B17);
+  color: #14131C !important;
+  font-weight: 700;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(201, 161, 59, 0.4);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 2px solid #C9A13B;
+  color: #F2DC97 !important;
+  margin-left: 12px;
+}
+
+.btn-small {
+  padding: 8px 18px;
+  font-size: 15px;
+}

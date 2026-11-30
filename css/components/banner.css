@@ -1,0 +1,55 @@
+.banner {
+  background: radial-gradient(circle at 75% 45%, rgba(201, 161, 59, 0.35), transparent 45%),
+              linear-gradient(180deg, #2A2214 0%, #14131C 100%);
+  padding: 80px 0;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.banner-text {
+  max-width: 560px;
+}
+
+.banner h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin: 8px 0 16px;
+  color: #F6EFDD;
+}
+
+.banner p {
+  color: #CFC4A8;
+  font-size: 19px;
+  margin-bottom: 32px;
+}
+
+.banner .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  color: #C9A13B;
+  margin-bottom: 0;
+}
+
+.banner-image {
+  width: 340px;
+  max-width: 40%;
+}
+
+@media (max-width: 768px) {
+  .banner-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .banner h1 {
+    font-size: 40px;
+  }
+  .banner-image {
+    max-width: 60%;
+  }
+}
