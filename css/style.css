@@ -1,0 +1,98 @@
+/* Importing Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;600;700&display=swap');
+
+/* Importing component files */
+@import url('components/container.css');
+@import url('components/navbar.css');
+@import url('components/button.css');
+@import url('components/banner.css');
+@import url('components/card.css');
+@import url('components/avatar.css');
+@import url('components/typeform.css');
+@import url('components/footer.css');
+
+/* General style rules for fonts and colors */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #3D3A35;
+  background-color: #FFFFFF;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #14131C;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+a {
+  text-decoration: none;
+}
+
+em {
+  color: #C9A13B;
+}
+
+/* How it works */
+.steps {
+  display: flex;
+  gap: 24px;
+}
+
+.step {
+  flex: 1;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #F8F4EA;
+}
+
+.step h3 {
+  margin: 12px 0 4px;
+}
+
+.step-number {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #F2DC97, #C9A13B, #8E6B17);
+  color: #14131C;
+  font-weight: 700;
+}
+
+/* Quote */
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  background-color: #14131C;
+  border-radius: 8px;
+}
+
+.quote-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 22px;
+  color: #F6EFDD;
+  margin: 0;
+}
+
+.quote-author {
+  color: #C9A13B;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 768px) {
+  .steps, .quote {
+    flex-direction: column;
+  }
+}
