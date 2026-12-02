@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blue Note Tonight — Live jazz in Paris, tonight</title>
     <meta name="description" content="Every jam session and jazz gig happening tonight in Paris, updated live by the venues.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
@@ -13,8 +14,8 @@
     <div class="navbar">
       <a href="#" class="navbar-brand">&#9834; bluenote <em>tonight</em></a>
       <div class="navbar-links">
-        <a href="#tonight">Tonight</a>
-        <a href="#clubs">Clubs</a>
+        <a href="#tonight">Clubs</a>
+        <a href="#venues">For venues</a>
         <a href="#join" class="btn btn-small">Get early access</a>
       </div>
     </div>
@@ -29,7 +30,6 @@
           <a href="#tonight" class="btn">Find jazz tonight</a>
           <a href="#join" class="btn btn-ghost">I'm a venue</a>
         </div>
-        <img src="images/vinyl.svg" alt="Golden vinyl record" class="banner-image">
       </div>
     </div>
 
@@ -38,80 +38,81 @@
       <h2>How it works</h2>
       <div class="steps">
         <div class="step">
-          <span class="step-number">1</span>
+          <span class="step-number"><i class="fa-solid fa-magnifying-glass"></i></span>
           <h3>Search</h3>
           <p>Tell us where you are, when you want to go out and your budget.</p>
         </div>
         <div class="step">
-          <span class="step-number">2</span>
+          <span class="step-number"><i class="fa-solid fa-map-location-dot"></i></span>
           <h3>Pick your night</h3>
           <p>See every gig on a live map, with seats left and a 30-second audio preview.</p>
         </div>
         <div class="step">
-          <span class="step-number">3</span>
+          <span class="step-number"><i class="fa-solid fa-ticket"></i></span>
           <h3>Book your seat</h3>
           <p>Book in one click, share with your friends and get a reminder before the doors open.</p>
         </div>
       </div>
     </div>
 
-    <!-- Card grid: tonight -->
+    <!-- Card grid: jazz clubs -->
     <div class="container section" id="tonight">
-      <h2>Jam sessions happening tonight</h2>
+      <h2>The Paris jazz clubs we cover</h2>
+      <p>Click a club to visit its website and see tonight's programme.</p>
       <div class="cards">
-        <div class="card">
-          <img src="images/vinyl.svg" alt="Vinyl record">
+        <a href="https://www.ducdeslombards.com" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Le_Duc_des_Lombards_-_Paris_-_1.jpg/960px-Le_Duc_des_Lombards_-_Paris_-_1.jpg" alt="Facade of the Duc des Lombards jazz club">
           <div class="card-infos">
-            <h3>Midnight Jam</h3>
-            <p>Le Petit Swing · 11e · 21:00</p>
-            <p class="card-tag">Free · 12 seats left</p>
+            <h3>Duc des Lombards <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>42 rue des Lombards · 1er</p>
+            <p class="card-tag">Jazz club &amp; restaurant · Since 1984</p>
           </div>
-        </div>
-        <div class="card">
-          <img src="images/piano.svg" alt="Piano keys">
+        </a>
+        <a href="https://www.sunset-sunside.com" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Sunset-Sunside_-_Paris.jpg/960px-Sunset-Sunside_-_Paris.jpg" alt="Terrace of the Sunset-Sunside jazz club">
           <div class="card-infos">
-            <h3>Trio Nuit Bleue</h3>
-            <p>Cave à Notes · 11e · 21:30</p>
-            <p class="card-tag">10 € · Piano trio</p>
+            <h3>Sunset-Sunside <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>60 rue des Lombards · 1er</p>
+            <p class="card-tag">Two stages · Monday jam sessions</p>
           </div>
-        </div>
-        <div class="card">
-          <img src="images/bass.svg" alt="Double bass">
+        </a>
+        <a href="https://www.lebaisersale.com" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Le_Baiser_Sal%C3%A9_-_Paris.jpg/960px-Le_Baiser_Sal%C3%A9_-_Paris.jpg" alt="Terrace of Le Baiser Salé jazz club">
           <div class="card-infos">
-            <h3>Open Jam Session</h3>
-            <p>Chez Mingus · 10e · 20:30</p>
-            <p class="card-tag">Free · Almost full</p>
+            <h3>Le Baiser Salé <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>58 rue des Lombards · 1er</p>
+            <p class="card-tag">Afro-jazz &amp; fusion · Sunday jams</p>
           </div>
-        </div>
-        <div class="card">
-          <img src="images/trumpet.svg" alt="Trumpet">
+        </a>
+        <a href="https://www.caveaudelahuchette.fr" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Le_Caveau_de_la_Huchette.jpg/960px-Le_Caveau_de_la_Huchette.jpg" alt="Dancers inside the vaulted cellar of the Caveau de la Huchette">
           <div class="card-infos">
-            <h3>Havana After Dark</h3>
-            <p>Bebop Club · 3e · 22:00</p>
-            <p class="card-tag">12 € · Latin jazz</p>
+            <h3>Caveau de la Huchette <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>5 rue de la Huchette · 5e</p>
+            <p class="card-tag">Swing &amp; dancing · Since 1946</p>
           </div>
-        </div>
-        <div class="card">
-          <img src="images/mic.svg" alt="Microphone on stage">
+        </a>
+        <a href="https://www.newmorning.com" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Rue_des_Petites-%C3%89curies_%28Paris%29%2C_New_Morning.jpg/960px-Rue_des_Petites-%C3%89curies_%28Paris%29%2C_New_Morning.jpg" alt="Entrance of the New Morning club">
           <div class="card-infos">
-            <h3>Soul Sessions</h3>
-            <p>Le Duc · 1er · 21:00</p>
-            <p class="card-tag">15 € · Vocal jazz</p>
+            <h3>New Morning <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>7-9 rue des Petites-Écuries · 10e</p>
+            <p class="card-tag">Jazz &amp; world music · Since 1981</p>
           </div>
-        </div>
-        <div class="card">
-          <img src="images/piano.svg" alt="Piano keys">
+        </a>
+        <a href="https://www.balblomet.fr" target="_blank" class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bal_Blomet.jpg/960px-Bal_Blomet.jpg" alt="Stage of the Bal Blomet with a grand piano">
           <div class="card-infos">
-            <h3>Big Band Night</h3>
-            <p>Sunside · 1er · 20:00</p>
-            <p class="card-tag">14 € · Swing</p>
+            <h3>Bal Blomet <i class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+            <p>33 rue Blomet · 15e</p>
+            <p class="card-tag">Historic jazz cabaret · Since 1924</p>
           </div>
-        </div>
+        </a>
       </div>
     </div>
 
     <!-- Testimonial with avatar -->
-    <div class="container section" id="clubs">
+    <div class="container section" id="venues">
       <h2>Made for the clubs, too</h2>
       <div class="quote">
         <img src="images/avatar.svg" alt="Venue owner avatar" class="avatar avatar-large">
@@ -134,6 +135,20 @@
     <!-- Footer -->
     <div class="footer">
       <p>&#9834; bluenote <em>tonight</em> — made with love in Paris by Julie Bou Fadel</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/julie-bou-fadel/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/julie__bf/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/boufadeljulie" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+      <p class="credits">Photos from Wikimedia Commons:
+        <a href="https://commons.wikimedia.org/wiki/File:Sunset-Sunside.jpg" target="_blank">banner by Luc Legay</a> (CC BY-SA 2.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Le_Duc_des_Lombards_-_Paris_-_1.jpg" target="_blank">Duc des Lombards</a>,
+        <a href="https://commons.wikimedia.org/wiki/File:Sunset-Sunside_-_Paris.jpg" target="_blank">Sunset-Sunside</a> and
+        <a href="https://commons.wikimedia.org/wiki/File:Le_Baiser_Sal%C3%A9_-_Paris.jpg" target="_blank">Baiser Salé</a> by Peter Potrowl (CC BY 3.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Rue_des_Petites-%C3%89curies_(Paris),_New_Morning.jpg" target="_blank">New Morning by Coyau</a> (CC BY-SA 3.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Le_Caveau_de_la_Huchette.jpg" target="_blank">Caveau de la Huchette by Richardprins</a> and
+        <a href="https://commons.wikimedia.org/wiki/File:Bal_Blomet.jpg" target="_blank">Bal Blomet by Zythème</a> (public domain).
+      </p>
     </div>
 
     <script src="https://embed.typeform.com/next/embed.js"></script>
